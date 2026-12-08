@@ -1,0 +1,10 @@
+# Real trades: never upload
+imports/
+# Personal notes and local Claude settings
+.claude/
+.mcp.json
+CLAUDE.md
+HANDOFF_*.md
+CARRYOVER_*.md
+# Old test screenshots (may show trades)
+.playwright-mcp/

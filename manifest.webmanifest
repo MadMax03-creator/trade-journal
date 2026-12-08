@@ -1,0 +1,13 @@
+{
+  "name": "Trade Journal",
+  "short_name": "Journal",
+  "description": "Personal trade journal with P&L calendar and analytics.",
+  "start_url": "./#dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#111213",
+  "theme_color": "#191919",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
